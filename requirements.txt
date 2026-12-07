@@ -1,0 +1,11 @@
+# Counselling practice app (app.py)
+streamlit>=1.40
+google-genai>=1.0
+openai>=1.40
+python-dotenv>=1.0
+pandas>=2.0
+
+# Original Chainlit demos (chatbot_using_*.py) - only needed if you run those
+# chainlit
+# google-generativeai
+# pillow
